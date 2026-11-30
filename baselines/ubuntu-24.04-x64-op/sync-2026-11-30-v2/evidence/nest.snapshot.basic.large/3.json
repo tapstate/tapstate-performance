@@ -1,0 +1,21 @@
+{
+  "arm": "single",
+  "attempt": 1,
+  "batch": 0,
+  "case_id": "nest.snapshot.basic.large",
+  "case_version": 1,
+  "head_sha": "f49c23c609aae6f3696b162e96cea368a5836025",
+  "manifest_sha256": "b9c0049535268d705893480e4d4e53ce97125304a5ec776a58a5cea07507b648",
+  "metric": "completion_ms",
+  "repeat": 3,
+  "retained_observations": [
+    {
+      "encoding": "gzip",
+      "path": "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/raw/nest.snapshot.basic.large/3/single/result.json.gz",
+      "sha256_uncompressed": "d3af5f85c429eab534fa2a68020d0d6527cdc423c60e7eeaf0a615231a6e3500"
+    }
+  ],
+  "run_id": 46146955856,
+  "target_readback_rows": 2500,
+  "value": 24806.0
+}

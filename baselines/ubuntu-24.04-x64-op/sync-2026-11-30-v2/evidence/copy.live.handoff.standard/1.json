@@ -1,0 +1,21 @@
+{
+  "arm": "single",
+  "attempt": 1,
+  "batch": 0,
+  "case_id": "copy.live.handoff.standard",
+  "case_version": 1,
+  "head_sha": "154a29cb6fbd9dca71a2d0a77658fa101b0e5d7c",
+  "manifest_sha256": "8d01e75071c83232ec81f964d2524ca3d76ca3ff2bbdba7c5618875e6b384d2c",
+  "metric": "endpoint_p95_ms",
+  "repeat": 1,
+  "retained_observations": [
+    {
+      "encoding": "gzip",
+      "path": "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/raw/copy.live.handoff.standard/1/single/result.json.gz",
+      "sha256_uncompressed": "836eb36cd32a7ef10fabe56162efc14df51b077fef9ef4131496e5756d06d2d2"
+    }
+  ],
+  "run_id": 46129622770,
+  "target_readback_rows": 34633,
+  "value": 996.0
+}

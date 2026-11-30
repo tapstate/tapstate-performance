@@ -1,0 +1,45 @@
+{
+  "arm": "uniform",
+  "attempt": 1,
+  "batch": 0,
+  "case_id": "nest.live.child-update.standard",
+  "case_version": 1,
+  "head_sha": "bc2176f180a12aa89d11a4c3c1d84ddc00837911",
+  "manifest_sha256": "a904d22a8d9ab888e8f3bd6b8bef967d8d87300e1feb8c7569ef0c6282424be6",
+  "metric": "endpoint_p95_ms",
+  "paired_container_sha256": "c425a45fa0357b70c2ac5c8a043f8634dca351861e66caf2eb14c92e52dea7d9",
+  "repeat": 1,
+  "retained_observations": [
+    {
+      "encoding": "gzip",
+      "path": "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/raw/nest.live.child-update.standard/1/uniform/arm-result.json.gz",
+      "representation": "root payloads retained as counts and digests",
+      "sha256_uncompressed": "8a88d587c6a552d21484bce85608b33a79b74eb1ffef118be61c3ce803847ff0",
+      "source_sha256": "df3e8953630986022028cb764bb8a036200be160447b73b9e07e138837a4d160"
+    }
+  ],
+  "run_id": 46257757326,
+  "value": 1005.0,
+  "verified_run": {
+    "actual_acknowledged_events_per_second": 24.926666666666666,
+    "fresh_settled_delta": 7478,
+    "groups": {
+      "confirmedGroups": 7478,
+      "confirmedSourceEvents": 7478,
+      "crossWindowGroups": 0,
+      "lateGroups": 0,
+      "multiEventGroups": 0,
+      "scoringGroups": 7478,
+      "scoringSourceEvents": 7478
+    },
+    "hot_key_selections": {
+      "measurement": 0,
+      "warmup": 0
+    },
+    "immediate_settled_delta": 7478,
+    "p95_ms": 1005.0,
+    "readback_roots": 6250,
+    "source_acknowledged_after_window": false,
+    "source_events": 7478
+  }
+}

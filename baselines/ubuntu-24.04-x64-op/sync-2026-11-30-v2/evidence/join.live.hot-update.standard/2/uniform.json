@@ -1,0 +1,41 @@
+{
+  "arm": "uniform",
+  "attempt": 1,
+  "batch": 0,
+  "case_id": "join.live.hot-update.standard",
+  "case_version": 1,
+  "head_sha": "72540a27c4e05105fa13d1d2f6c7a198423307e4",
+  "manifest_sha256": "7800585cdf59c9e9e341c9533bb0c9f73cd29b44ac4b049c2a913084fb7b4758",
+  "metric": "endpoint_p95_ms",
+  "paired_container_sha256": "af564f7f89a39bbb1088ddb9e81f52390e857c412ad187396cc5c854dd2ac923",
+  "repeat": 2,
+  "retained_observations": [
+    {
+      "encoding": "gzip",
+      "path": "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/raw/join.live.hot-update.standard/2/uniform/arm-result.json.gz",
+      "sha256_uncompressed": "3472b55ac8ec4b47afd6bd1b92242bf70589506c756770e6e5db57918824b2e1"
+    }
+  ],
+  "run_id": 46261089834,
+  "value": 948.0,
+  "verified_run": {
+    "acknowledged_after_window": false,
+    "acknowledged_per_second": 5.0,
+    "coverage": 1.0,
+    "duplicate_target_confirmations": 0,
+    "hot_source_selections": 0,
+    "minimum_p95_samples": 600,
+    "p95_ms": 948.0,
+    "readback_rows": 40560,
+    "required_coverage": 0.9990000000000001,
+    "scored_updates": 1050,
+    "scored_writes_confirmed": 13673,
+    "scored_writes_expected": 13673,
+    "source_events": 1500,
+    "source_groups_fully_confirmed": 1500,
+    "source_groups_requiring_writes": 1500,
+    "status": "completed",
+    "unexpected_target_identities": 0,
+    "warm_updates": 105
+  }
+}
