@@ -1,0 +1,21 @@
+{
+  "arm": "single",
+  "attempt": 1,
+  "batch": 3,
+  "case_id": "unwind.snapshot.basic.large",
+  "case_version": 1,
+  "head_sha": "37fd6f6ab2fb39b91051813cc080deb459b15d15",
+  "manifest_sha256": "4d86020807f8d2989987f6748a23fe4807f04bcf5df2c6ec7615b8fac3ba4276",
+  "metric": "completion_ms",
+  "repeat": 1,
+  "retained_observations": [
+    {
+      "encoding": "gzip",
+      "path": "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/raw/unwind.snapshot.basic.large/1/single/result.json.gz",
+      "sha256_uncompressed": "84287d044e049fba70c1762af05e9a097d9a22e210f5a8343964002d72c842eb"
+    }
+  ],
+  "run_id": 46133294535,
+  "target_readback_rows": 40000,
+  "value": 28689.0
+}

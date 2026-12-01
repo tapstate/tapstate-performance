@@ -1,0 +1,26 @@
+{
+  "arm": "single",
+  "attempt": 1,
+  "batch": 2,
+  "case_id": "copy.snapshot.basic.small",
+  "case_version": 1,
+  "head_sha": "07e3c396eb868bb76aaa859a21e1624e5b0e12fb",
+  "manifest_sha256": "5f72485330346e9b86965383d54aa45622da3581fee6654789d5f99890455c25",
+  "metric": "completion_ms",
+  "repeat": 1,
+  "retained_observations": [
+    {
+      "encoding": "gzip",
+      "path": "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/raw/copy.snapshot.basic.small/1/single/result.json.gz",
+      "sha256_uncompressed": "1e4fd799251d937de30338b767b3642e98f407d422dcd67b398c12903dfc48b8"
+    },
+    {
+      "encoding": "gzip",
+      "path": "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/raw/copy.snapshot.basic.small/1/single/snapshot-writes.tsv.ack.gz",
+      "sha256_uncompressed": "609ba6cd5202bb7bef5bf61a590511e5263fa88befe5de805fa5ed3b43d8f7a0"
+    }
+  ],
+  "run_id": 46115313554,
+  "target_readback_rows": 100000,
+  "value": 12729.0
+}

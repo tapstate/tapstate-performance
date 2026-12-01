@@ -1,0 +1,60 @@
+{
+  "arm": "unlimited",
+  "attempt": 1,
+  "case_id": "copy.live.slow-target.large",
+  "case_version": 2,
+  "head_sha": "f813b3ee7cddd1f34f7eba806873d30ca10ec7ec",
+  "manifest_sha256": "238f336b9474b39ca0cdab36de7488f585507c9cedb0958149bfd2f51bdca2a8",
+  "metric": "measurement.rss_peak_bytes",
+  "paired_container_sha256": "fe36bf1dee4f0d7df1503de007677bb84ea7b88d2166209289534d489b8dc454",
+  "repeat": 2,
+  "retained_observations": [
+    {
+      "encoding": "gzip",
+      "path": "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/raw/copy.live.slow-target.large/2/unlimited/arm-result.json.gz",
+      "sha256_uncompressed": "2e23abadc35496877d7871295ac9489a104e278c2a6fbc3c215b798ce1ba0780"
+    },
+    {
+      "encoding": "gzip",
+      "path": "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/raw/copy.live.slow-target.large/2/unlimited/op-resource.jsonl.gz",
+      "sha256_uncompressed": "0867b84f152c8a463395d742ad899f3c59516555ae5d0d8565db87a2f3c8f303"
+    }
+  ],
+  "run_id": 46368799478,
+  "value": 1168416768,
+  "verified_run": {
+    "actual_source_events": 28535,
+    "actual_source_rate": 95.11666666666666,
+    "final_readback_rows": 33524,
+    "majority_visible_at_drain": 28534,
+    "measurement_peak_rss_bytes": 1168416768,
+    "metric_conditions": {
+      "conditions": {
+        "database_conditions": {
+          "batch_size": 32,
+          "mongo_version": "7.0.48",
+          "pre_images": true,
+          "replica_set": "docker-rs",
+          "string_base_lengths": {
+            "records": 319
+          },
+          "write_concern": "majority"
+        },
+        "effective_input_rows": {
+          "records": 10000
+        },
+        "mongo_topology": "owned shared replica set with test commands",
+        "op_heap_limit_mib": 768,
+        "sampling_interval_ms": 500,
+        "source_window_protocol": "deadline-actual-events-v1"
+      },
+      "scope": "OP process",
+      "source": "procfs process status",
+      "unit": "B",
+      "window_ref": "measurement"
+    },
+    "rss_sample_coverage": 0.9983333333333333,
+    "rss_samples": 599,
+    "status": "completed"
+  }
+}

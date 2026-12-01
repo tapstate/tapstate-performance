@@ -1,0 +1,21 @@
+{
+  "arm": "single",
+  "attempt": 1,
+  "batch": 0,
+  "case_id": "join.backlog.basic.standard",
+  "case_version": 1,
+  "head_sha": "cc00bd0591262c7eb94997d8818d397a5f2f6184",
+  "manifest_sha256": "0292b4527492d7ebe59a8b6d0d2b39c651c892c8ae1129df9e31b3f682bca33f",
+  "metric": "completion_ms",
+  "repeat": 3,
+  "retained_observations": [
+    {
+      "encoding": "gzip",
+      "path": "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/raw/join.backlog.basic.standard/3/single/result.json.gz",
+      "sha256_uncompressed": "b94297f470b7a802873df015175ab6528886365d1ed23c3156dce1fdc8b5a274"
+    }
+  ],
+  "run_id": 46153029759,
+  "target_readback_rows": 29265,
+  "value": 183698.0
+}

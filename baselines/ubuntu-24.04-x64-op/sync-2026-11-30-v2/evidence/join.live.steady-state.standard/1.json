@@ -1,0 +1,31 @@
+{
+  "arm": "single",
+  "attempt": 1,
+  "batch": 4,
+  "case_id": "join.live.steady-state.standard",
+  "case_version": 2,
+  "head_sha": "77674a8a48113d89730b07cfdb9cf2f2848a3287",
+  "manifest_sha256": "e8fd550f86ab4b59265cb02be7fb475b478ea5cdf66ce0d46f59fd8c924827fa",
+  "metric": "measurement.rss_peak_bytes",
+  "repeat": 1,
+  "retained_observations": [
+    {
+      "encoding": "gzip",
+      "path": "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/raw/join.live.steady-state.standard/1/single/result.json.gz",
+      "sha256_uncompressed": "08d2a0074fb4b61a86a73ad364b85611397c0937fb9b9fe6d31d23b4dd6284e1"
+    },
+    {
+      "encoding": "gzip",
+      "path": "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/raw/join.live.steady-state.standard/1/single/op-resource.jsonl.gz",
+      "sha256_uncompressed": "cf198624cbb07a207a69fed5e1d3478bc39f696027d9fcb680a44a229c9be604"
+    },
+    {
+      "encoding": "gzip",
+      "path": "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/raw/join.live.steady-state.standard/1/single/gc.log.gz",
+      "sha256_uncompressed": "f71429b76c2a68c3821cde07a6ecb37fd321ec61881728507afad8ad08028987"
+    }
+  ],
+  "run_id": 46104742263,
+  "target_readback_rows": 9000,
+  "value": 793649152
+}

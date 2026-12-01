@@ -1,0 +1,1068 @@
+{
+  "accepted_on": "2026-11-30",
+  "case_count": 64,
+  "environment": "ubuntu-24.04-x64-op",
+  "known_paused_cases": [
+    "join.snapshot.basic.small@1",
+    "join.snapshot.basic.standard@1"
+  ],
+  "measurement_groups": [
+    {
+      "arm": "single",
+      "case_id": "aggregate.backlog.basic.standard",
+      "metric": "completion_ms",
+      "sample_evidence": [
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/aggregate.backlog.basic.standard/1.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/aggregate.backlog.basic.standard/2.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/aggregate.backlog.basic.standard/3.json"
+      ],
+      "summary": {
+        "count": 3,
+        "max": 18731.0,
+        "median": 17322.0,
+        "min": 16773.0,
+        "range": 1958.0
+      },
+      "unit": "ms"
+    },
+    {
+      "arm": "single",
+      "case_id": "aggregate.live.basic.standard",
+      "metric": "endpoint_p95_ms",
+      "sample_evidence": [
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/aggregate.live.basic.standard/1.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/aggregate.live.basic.standard/2.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/aggregate.live.basic.standard/3.json"
+      ],
+      "summary": {
+        "count": 3,
+        "max": 1005.0,
+        "median": 1003.0,
+        "min": 1002.0,
+        "range": 3.0
+      },
+      "unit": "ms"
+    },
+    {
+      "arm": "single",
+      "case_id": "aggregate.snapshot.basic.large",
+      "metric": "completion_ms",
+      "sample_evidence": [
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/aggregate.snapshot.basic.large/1.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/aggregate.snapshot.basic.large/2.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/aggregate.snapshot.basic.large/3.json"
+      ],
+      "summary": {
+        "count": 3,
+        "max": 6551.0,
+        "median": 5795.0,
+        "min": 5671.0,
+        "range": 880.0
+      },
+      "unit": "ms"
+    },
+    {
+      "arm": "single",
+      "case_id": "aggregate.snapshot.basic.small",
+      "metric": "completion_ms",
+      "sample_evidence": [
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/aggregate.snapshot.basic.small/1.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/aggregate.snapshot.basic.small/2.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/aggregate.snapshot.basic.small/3.json"
+      ],
+      "summary": {
+        "count": 3,
+        "max": 8917.0,
+        "median": 8657.0,
+        "min": 8560.0,
+        "range": 357.0
+      },
+      "unit": "ms"
+    },
+    {
+      "arm": "single",
+      "case_id": "aggregate.snapshot.basic.standard",
+      "metric": "completion_ms",
+      "sample_evidence": [
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/aggregate.snapshot.basic.standard/1.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/aggregate.snapshot.basic.standard/2.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/aggregate.snapshot.basic.standard/3.json"
+      ],
+      "summary": {
+        "count": 3,
+        "max": 29280.0,
+        "median": 28757.0,
+        "min": 28372.0,
+        "range": 908.0
+      },
+      "unit": "ms"
+    },
+    {
+      "arm": "single",
+      "case_id": "aggregate.snapshot.basic.wide",
+      "metric": "completion_ms",
+      "sample_evidence": [
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/aggregate.snapshot.basic.wide/1.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/aggregate.snapshot.basic.wide/2.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/aggregate.snapshot.basic.wide/3.json"
+      ],
+      "summary": {
+        "count": 3,
+        "max": 11260.0,
+        "median": 11030.0,
+        "min": 10753.0,
+        "range": 507.0
+      },
+      "unit": "ms"
+    },
+    {
+      "arm": "single",
+      "case_id": "copy.backlog.fixed-iud.standard",
+      "metric": "completion_ms",
+      "sample_evidence": [
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/copy.backlog.fixed-iud.standard/1.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/copy.backlog.fixed-iud.standard/2.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/copy.backlog.fixed-iud.standard/3.json"
+      ],
+      "summary": {
+        "count": 3,
+        "max": 12750.0,
+        "median": 12149.0,
+        "min": 10688.0,
+        "range": 2062.0
+      },
+      "unit": "ms"
+    },
+    {
+      "arm": "single",
+      "case_id": "copy.live.basic.standard",
+      "metric": "endpoint_p95_ms",
+      "sample_evidence": [
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/copy.live.basic.standard/1.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/copy.live.basic.standard/2.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/copy.live.basic.standard/3.json"
+      ],
+      "summary": {
+        "count": 3,
+        "max": 994.0,
+        "median": 990.0,
+        "min": 987.0,
+        "range": 7.0
+      },
+      "unit": "ms"
+    },
+    {
+      "arm": "single",
+      "case_id": "copy.live.handoff.standard",
+      "metric": "endpoint_p95_ms",
+      "sample_evidence": [
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/copy.live.handoff.standard/1.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/copy.live.handoff.standard/2.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/copy.live.handoff.standard/3.json"
+      ],
+      "summary": {
+        "count": 3,
+        "max": 996.0,
+        "median": 996.0,
+        "min": 996.0,
+        "range": 0.0
+      },
+      "unit": "ms"
+    },
+    {
+      "arm": "limited",
+      "case_id": "copy.live.slow-target.large",
+      "metric": "measurement.rss_peak_bytes",
+      "sample_evidence": [
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/copy.live.slow-target.large/1/limited.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/copy.live.slow-target.large/2/limited.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/copy.live.slow-target.large/3/limited.json"
+      ],
+      "summary": {
+        "count": 3,
+        "max": 1200791552,
+        "median": 1197563904,
+        "min": 1197207552,
+        "range": 3584000
+      },
+      "unit": "B"
+    },
+    {
+      "arm": "unlimited",
+      "case_id": "copy.live.slow-target.large",
+      "metric": "measurement.rss_peak_bytes",
+      "sample_evidence": [
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/copy.live.slow-target.large/1/unlimited.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/copy.live.slow-target.large/2/unlimited.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/copy.live.slow-target.large/3/unlimited.json"
+      ],
+      "summary": {
+        "count": 3,
+        "max": 1168416768,
+        "median": 1166499840,
+        "min": 1162637312,
+        "range": 5779456
+      },
+      "unit": "B"
+    },
+    {
+      "arm": "single",
+      "case_id": "copy.snapshot.basic.small",
+      "metric": "completion_ms",
+      "sample_evidence": [
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/copy.snapshot.basic.small/1.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/copy.snapshot.basic.small/2.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/copy.snapshot.basic.small/3.json"
+      ],
+      "summary": {
+        "count": 3,
+        "max": 13218.0,
+        "median": 12854.0,
+        "min": 12729.0,
+        "range": 489.0
+      },
+      "unit": "ms"
+    },
+    {
+      "arm": "single",
+      "case_id": "copy.snapshot.basic.standard",
+      "metric": "completion_ms",
+      "sample_evidence": [
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/copy.snapshot.basic.standard/1.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/copy.snapshot.basic.standard/2.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/copy.snapshot.basic.standard/3.json"
+      ],
+      "summary": {
+        "count": 3,
+        "max": 3657.0,
+        "median": 3525.0,
+        "min": 3292.0,
+        "range": 365.0
+      },
+      "unit": "ms"
+    },
+    {
+      "arm": "single",
+      "case_id": "filter.backlog.basic.standard",
+      "metric": "completion_ms",
+      "sample_evidence": [
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/filter.backlog.basic.standard/1.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/filter.backlog.basic.standard/2.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/filter.backlog.basic.standard/3.json"
+      ],
+      "summary": {
+        "count": 3,
+        "max": 20877.0,
+        "median": 19074.0,
+        "min": 16602.0,
+        "range": 4275.0
+      },
+      "unit": "ms"
+    },
+    {
+      "arm": "single",
+      "case_id": "filter.live.basic.standard",
+      "metric": "endpoint_p95_ms",
+      "sample_evidence": [
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/filter.live.basic.standard/1.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/filter.live.basic.standard/2.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/filter.live.basic.standard/3.json"
+      ],
+      "summary": {
+        "count": 3,
+        "max": 993.0,
+        "median": 993.0,
+        "min": 987.0,
+        "range": 6.0
+      },
+      "unit": "ms"
+    },
+    {
+      "arm": "single",
+      "case_id": "filter.snapshot.basic.large",
+      "metric": "completion_ms",
+      "sample_evidence": [
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/filter.snapshot.basic.large/1.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/filter.snapshot.basic.large/2.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/filter.snapshot.basic.large/3.json"
+      ],
+      "summary": {
+        "count": 3,
+        "max": 6075.0,
+        "median": 6016.0,
+        "min": 5633.0,
+        "range": 442.0
+      },
+      "unit": "ms"
+    },
+    {
+      "arm": "single",
+      "case_id": "filter.snapshot.basic.small",
+      "metric": "completion_ms",
+      "sample_evidence": [
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/filter.snapshot.basic.small/1.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/filter.snapshot.basic.small/2.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/filter.snapshot.basic.small/3.json"
+      ],
+      "summary": {
+        "count": 3,
+        "max": 7544.0,
+        "median": 7450.0,
+        "min": 7139.0,
+        "range": 405.0
+      },
+      "unit": "ms"
+    },
+    {
+      "arm": "single",
+      "case_id": "filter.snapshot.basic.standard",
+      "metric": "completion_ms",
+      "sample_evidence": [
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/filter.snapshot.basic.standard/1.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/filter.snapshot.basic.standard/2.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/filter.snapshot.basic.standard/3.json"
+      ],
+      "summary": {
+        "count": 3,
+        "max": 9389.0,
+        "median": 9349.0,
+        "min": 8954.0,
+        "range": 435.0
+      },
+      "unit": "ms"
+    },
+    {
+      "arm": "single",
+      "case_id": "filter.snapshot.basic.wide",
+      "metric": "completion_ms",
+      "sample_evidence": [
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/filter.snapshot.basic.wide/1.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/filter.snapshot.basic.wide/2.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/filter.snapshot.basic.wide/3.json"
+      ],
+      "summary": {
+        "count": 3,
+        "max": 6437.0,
+        "median": 6436.0,
+        "min": 6357.0,
+        "range": 80.0
+      },
+      "unit": "ms"
+    },
+    {
+      "arm": "single",
+      "case_id": "join.backlog.basic.standard",
+      "metric": "completion_ms",
+      "sample_evidence": [
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/join.backlog.basic.standard/1.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/join.backlog.basic.standard/2.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/join.backlog.basic.standard/3.json"
+      ],
+      "summary": {
+        "count": 3,
+        "max": 183698.0,
+        "median": 180652.0,
+        "min": 179522.0,
+        "range": 4176.0
+      },
+      "unit": "ms"
+    },
+    {
+      "arm": "hot",
+      "case_id": "join.live.hot-update.standard",
+      "metric": "endpoint_p95_ms",
+      "sample_evidence": [
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/join.live.hot-update.standard/1/hot.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/join.live.hot-update.standard/2/hot.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/join.live.hot-update.standard/3/hot.json"
+      ],
+      "summary": {
+        "count": 3,
+        "max": 952.0,
+        "median": 949.0,
+        "min": 946.0,
+        "range": 6.0
+      },
+      "unit": "ms"
+    },
+    {
+      "arm": "uniform",
+      "case_id": "join.live.hot-update.standard",
+      "metric": "endpoint_p95_ms",
+      "sample_evidence": [
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/join.live.hot-update.standard/1/uniform.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/join.live.hot-update.standard/2/uniform.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/join.live.hot-update.standard/3/uniform.json"
+      ],
+      "summary": {
+        "count": 3,
+        "max": 957.0,
+        "median": 951.0,
+        "min": 948.0,
+        "range": 9.0
+      },
+      "unit": "ms"
+    },
+    {
+      "arm": "single",
+      "case_id": "join.live.steady-state.standard",
+      "metric": "measurement.rss_peak_bytes",
+      "sample_evidence": [
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/join.live.steady-state.standard/1.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/join.live.steady-state.standard/2.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/join.live.steady-state.standard/3.json"
+      ],
+      "summary": {
+        "count": 3,
+        "max": 814891008,
+        "median": 794075136,
+        "min": 793649152,
+        "range": 21241856
+      },
+      "unit": "B"
+    },
+    {
+      "arm": "single",
+      "case_id": "join.snapshot.basic.large",
+      "metric": "completion_ms",
+      "sample_evidence": [
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/join.snapshot.basic.large/1.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/join.snapshot.basic.large/2.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/join.snapshot.basic.large/3.json"
+      ],
+      "summary": {
+        "count": 3,
+        "max": 118171.0,
+        "median": 114345.0,
+        "min": 107545.0,
+        "range": 10626.0
+      },
+      "unit": "ms"
+    },
+    {
+      "arm": "single",
+      "case_id": "join.snapshot.basic.wide",
+      "metric": "completion_ms",
+      "sample_evidence": [
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/join.snapshot.basic.wide/1.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/join.snapshot.basic.wide/2.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/join.snapshot.basic.wide/3.json"
+      ],
+      "summary": {
+        "count": 3,
+        "max": 258863.0,
+        "median": 255309.0,
+        "min": 254021.0,
+        "range": 4842.0
+      },
+      "unit": "ms"
+    },
+    {
+      "arm": "single",
+      "case_id": "js.backlog.basic.standard",
+      "metric": "completion_ms",
+      "sample_evidence": [
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/js.backlog.basic.standard/1.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/js.backlog.basic.standard/2.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/js.backlog.basic.standard/3.json"
+      ],
+      "summary": {
+        "count": 3,
+        "max": 14344.0,
+        "median": 13600.0,
+        "min": 12729.0,
+        "range": 1615.0
+      },
+      "unit": "ms"
+    },
+    {
+      "arm": "single",
+      "case_id": "js.live.basic.standard",
+      "metric": "endpoint_p95_ms",
+      "sample_evidence": [
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/js.live.basic.standard/1.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/js.live.basic.standard/2.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/js.live.basic.standard/3.json"
+      ],
+      "summary": {
+        "count": 3,
+        "max": 991.0,
+        "median": 990.0,
+        "min": 989.0,
+        "range": 2.0
+      },
+      "unit": "ms"
+    },
+    {
+      "arm": "single",
+      "case_id": "js.snapshot.basic.large",
+      "metric": "completion_ms",
+      "sample_evidence": [
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/js.snapshot.basic.large/1.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/js.snapshot.basic.large/2.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/js.snapshot.basic.large/3.json"
+      ],
+      "summary": {
+        "count": 3,
+        "max": 8896.0,
+        "median": 8781.0,
+        "min": 8366.0,
+        "range": 530.0
+      },
+      "unit": "ms"
+    },
+    {
+      "arm": "single",
+      "case_id": "js.snapshot.basic.small",
+      "metric": "completion_ms",
+      "sample_evidence": [
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/js.snapshot.basic.small/1.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/js.snapshot.basic.small/2.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/js.snapshot.basic.small/3.json"
+      ],
+      "summary": {
+        "count": 3,
+        "max": 10128.0,
+        "median": 9547.0,
+        "min": 8466.0,
+        "range": 1662.0
+      },
+      "unit": "ms"
+    },
+    {
+      "arm": "single",
+      "case_id": "js.snapshot.basic.standard",
+      "metric": "completion_ms",
+      "sample_evidence": [
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/js.snapshot.basic.standard/1.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/js.snapshot.basic.standard/2.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/js.snapshot.basic.standard/3.json"
+      ],
+      "summary": {
+        "count": 3,
+        "max": 16948.0,
+        "median": 16812.0,
+        "min": 16294.0,
+        "range": 654.0
+      },
+      "unit": "ms"
+    },
+    {
+      "arm": "single",
+      "case_id": "js.snapshot.basic.wide",
+      "metric": "completion_ms",
+      "sample_evidence": [
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/js.snapshot.basic.wide/1.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/js.snapshot.basic.wide/2.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/js.snapshot.basic.wide/3.json"
+      ],
+      "summary": {
+        "count": 3,
+        "max": 9764.0,
+        "median": 9623.0,
+        "min": 9102.0,
+        "range": 662.0
+      },
+      "unit": "ms"
+    },
+    {
+      "arm": "single",
+      "case_id": "map.backlog.basic.standard",
+      "metric": "completion_ms",
+      "sample_evidence": [
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/map.backlog.basic.standard/1.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/map.backlog.basic.standard/2.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/map.backlog.basic.standard/3.json"
+      ],
+      "summary": {
+        "count": 3,
+        "max": 12864.0,
+        "median": 12016.0,
+        "min": 11303.0,
+        "range": 1561.0
+      },
+      "unit": "ms"
+    },
+    {
+      "arm": "single",
+      "case_id": "map.live.basic.standard",
+      "metric": "endpoint_p95_ms",
+      "sample_evidence": [
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/map.live.basic.standard/1.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/map.live.basic.standard/2.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/map.live.basic.standard/3.json"
+      ],
+      "summary": {
+        "count": 3,
+        "max": 997.0,
+        "median": 996.0,
+        "min": 995.0,
+        "range": 2.0
+      },
+      "unit": "ms"
+    },
+    {
+      "arm": "single",
+      "case_id": "map.snapshot.basic.large",
+      "metric": "completion_ms",
+      "sample_evidence": [
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/map.snapshot.basic.large/1.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/map.snapshot.basic.large/2.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/map.snapshot.basic.large/3.json"
+      ],
+      "summary": {
+        "count": 3,
+        "max": 5019.0,
+        "median": 5012.0,
+        "min": 4878.0,
+        "range": 141.0
+      },
+      "unit": "ms"
+    },
+    {
+      "arm": "single",
+      "case_id": "map.snapshot.basic.small",
+      "metric": "completion_ms",
+      "sample_evidence": [
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/map.snapshot.basic.small/1.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/map.snapshot.basic.small/2.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/map.snapshot.basic.small/3.json"
+      ],
+      "summary": {
+        "count": 3,
+        "max": 7455.0,
+        "median": 7019.0,
+        "min": 7008.0,
+        "range": 447.0
+      },
+      "unit": "ms"
+    },
+    {
+      "arm": "single",
+      "case_id": "map.snapshot.basic.standard",
+      "metric": "completion_ms",
+      "sample_evidence": [
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/map.snapshot.basic.standard/1.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/map.snapshot.basic.standard/2.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/map.snapshot.basic.standard/3.json"
+      ],
+      "summary": {
+        "count": 3,
+        "max": 8518.0,
+        "median": 8468.0,
+        "min": 8135.0,
+        "range": 383.0
+      },
+      "unit": "ms"
+    },
+    {
+      "arm": "single",
+      "case_id": "map.snapshot.basic.wide",
+      "metric": "completion_ms",
+      "sample_evidence": [
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/map.snapshot.basic.wide/1.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/map.snapshot.basic.wide/2.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/map.snapshot.basic.wide/3.json"
+      ],
+      "summary": {
+        "count": 3,
+        "max": 10646.0,
+        "median": 9935.0,
+        "min": 9433.0,
+        "range": 1213.0
+      },
+      "unit": "ms"
+    },
+    {
+      "arm": "single",
+      "case_id": "mixed.snapshot.double-map.standard",
+      "metric": "completion_ms",
+      "sample_evidence": [
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/mixed.snapshot.double-map.standard/1.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/mixed.snapshot.double-map.standard/2.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/mixed.snapshot.double-map.standard/3.json"
+      ],
+      "summary": {
+        "count": 3,
+        "max": 12982.0,
+        "median": 12914.0,
+        "min": 12367.0,
+        "range": 615.0
+      },
+      "unit": "ms"
+    },
+    {
+      "arm": "single",
+      "case_id": "nest.backlog.basic.standard",
+      "metric": "completion_ms",
+      "sample_evidence": [
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/nest.backlog.basic.standard/1.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/nest.backlog.basic.standard/2.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/nest.backlog.basic.standard/3.json"
+      ],
+      "summary": {
+        "count": 3,
+        "max": 117021.0,
+        "median": 115348.0,
+        "min": 114364.0,
+        "range": 2657.0
+      },
+      "unit": "ms"
+    },
+    {
+      "arm": "single",
+      "case_id": "nest.live.basic.standard",
+      "metric": "endpoint_p95_ms",
+      "sample_evidence": [
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/nest.live.basic.standard/1.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/nest.live.basic.standard/2.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/nest.live.basic.standard/3.json"
+      ],
+      "summary": {
+        "count": 3,
+        "max": 1984.0,
+        "median": 1428.0,
+        "min": 1399.0,
+        "range": 585.0
+      },
+      "unit": "ms"
+    },
+    {
+      "arm": "hot",
+      "case_id": "nest.live.child-update.standard",
+      "metric": "endpoint_p95_ms",
+      "sample_evidence": [
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/nest.live.child-update.standard/1/hot.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/nest.live.child-update.standard/2/hot.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/nest.live.child-update.standard/3/hot.json"
+      ],
+      "summary": {
+        "count": 3,
+        "max": 1018.0,
+        "median": 1017.0,
+        "min": 1011.0,
+        "range": 7.0
+      },
+      "unit": "ms"
+    },
+    {
+      "arm": "uniform",
+      "case_id": "nest.live.child-update.standard",
+      "metric": "endpoint_p95_ms",
+      "sample_evidence": [
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/nest.live.child-update.standard/1/uniform.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/nest.live.child-update.standard/2/uniform.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/nest.live.child-update.standard/3/uniform.json"
+      ],
+      "summary": {
+        "count": 3,
+        "max": 1035.0,
+        "median": 1017.0,
+        "min": 1005.0,
+        "range": 30.0
+      },
+      "unit": "ms"
+    },
+    {
+      "arm": "single",
+      "case_id": "nest.snapshot.basic.large",
+      "metric": "completion_ms",
+      "sample_evidence": [
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/nest.snapshot.basic.large/1.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/nest.snapshot.basic.large/2.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/nest.snapshot.basic.large/3.json"
+      ],
+      "summary": {
+        "count": 3,
+        "max": 24806.0,
+        "median": 22884.0,
+        "min": 22034.0,
+        "range": 2772.0
+      },
+      "unit": "ms"
+    },
+    {
+      "arm": "single",
+      "case_id": "nest.snapshot.basic.small",
+      "metric": "completion_ms",
+      "sample_evidence": [
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/nest.snapshot.basic.small/1.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/nest.snapshot.basic.small/2.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/nest.snapshot.basic.small/3.json"
+      ],
+      "summary": {
+        "count": 3,
+        "max": 60626.0,
+        "median": 59839.0,
+        "min": 59577.0,
+        "range": 1049.0
+      },
+      "unit": "ms"
+    },
+    {
+      "arm": "single",
+      "case_id": "nest.snapshot.basic.standard",
+      "metric": "completion_ms",
+      "sample_evidence": [
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/nest.snapshot.basic.standard/1.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/nest.snapshot.basic.standard/2.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/nest.snapshot.basic.standard/3.json"
+      ],
+      "summary": {
+        "count": 3,
+        "max": 78904.0,
+        "median": 77962.0,
+        "min": 76528.0,
+        "range": 2376.0
+      },
+      "unit": "ms"
+    },
+    {
+      "arm": "single",
+      "case_id": "nest.snapshot.basic.wide",
+      "metric": "completion_ms",
+      "sample_evidence": [
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/nest.snapshot.basic.wide/1.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/nest.snapshot.basic.wide/2.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/nest.snapshot.basic.wide/3.json"
+      ],
+      "summary": {
+        "count": 3,
+        "max": 34970.0,
+        "median": 32808.0,
+        "min": 32014.0,
+        "range": 2956.0
+      },
+      "unit": "ms"
+    },
+    {
+      "arm": "single",
+      "case_id": "union.backlog.basic.standard",
+      "metric": "completion_ms",
+      "sample_evidence": [
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/union.backlog.basic.standard/1.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/union.backlog.basic.standard/2.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/union.backlog.basic.standard/3.json"
+      ],
+      "summary": {
+        "count": 3,
+        "max": 16682.0,
+        "median": 14098.0,
+        "min": 10745.0,
+        "range": 5937.0
+      },
+      "unit": "ms"
+    },
+    {
+      "arm": "single",
+      "case_id": "union.live.basic.standard",
+      "metric": "endpoint_p95_ms",
+      "sample_evidence": [
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/union.live.basic.standard/1.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/union.live.basic.standard/2.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/union.live.basic.standard/3.json"
+      ],
+      "summary": {
+        "count": 3,
+        "max": 985.0,
+        "median": 982.0,
+        "min": 982.0,
+        "range": 3.0
+      },
+      "unit": "ms"
+    },
+    {
+      "arm": "single",
+      "case_id": "union.snapshot.basic.large",
+      "metric": "completion_ms",
+      "sample_evidence": [
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/union.snapshot.basic.large/1.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/union.snapshot.basic.large/2.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/union.snapshot.basic.large/3.json"
+      ],
+      "summary": {
+        "count": 3,
+        "max": 7242.0,
+        "median": 7122.0,
+        "min": 6949.0,
+        "range": 293.0
+      },
+      "unit": "ms"
+    },
+    {
+      "arm": "single",
+      "case_id": "union.snapshot.basic.small",
+      "metric": "completion_ms",
+      "sample_evidence": [
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/union.snapshot.basic.small/1.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/union.snapshot.basic.small/2.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/union.snapshot.basic.small/3.json"
+      ],
+      "summary": {
+        "count": 3,
+        "max": 13687.0,
+        "median": 13547.0,
+        "min": 13538.0,
+        "range": 149.0
+      },
+      "unit": "ms"
+    },
+    {
+      "arm": "single",
+      "case_id": "union.snapshot.basic.standard",
+      "metric": "completion_ms",
+      "sample_evidence": [
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/union.snapshot.basic.standard/1.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/union.snapshot.basic.standard/2.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/union.snapshot.basic.standard/3.json"
+      ],
+      "summary": {
+        "count": 3,
+        "max": 10051.0,
+        "median": 10016.0,
+        "min": 9985.0,
+        "range": 66.0
+      },
+      "unit": "ms"
+    },
+    {
+      "arm": "single",
+      "case_id": "union.snapshot.basic.wide",
+      "metric": "completion_ms",
+      "sample_evidence": [
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/union.snapshot.basic.wide/1.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/union.snapshot.basic.wide/2.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/union.snapshot.basic.wide/3.json"
+      ],
+      "summary": {
+        "count": 3,
+        "max": 7544.0,
+        "median": 7418.0,
+        "min": 7395.0,
+        "range": 149.0
+      },
+      "unit": "ms"
+    },
+    {
+      "arm": "single",
+      "case_id": "unwind.backlog.basic.standard",
+      "metric": "completion_ms",
+      "sample_evidence": [
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/unwind.backlog.basic.standard/1.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/unwind.backlog.basic.standard/2.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/unwind.backlog.basic.standard/3.json"
+      ],
+      "summary": {
+        "count": 3,
+        "max": 27882.0,
+        "median": 27290.0,
+        "min": 25025.0,
+        "range": 2857.0
+      },
+      "unit": "ms"
+    },
+    {
+      "arm": "single",
+      "case_id": "unwind.live.basic.standard",
+      "metric": "endpoint_p95_ms",
+      "sample_evidence": [
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/unwind.live.basic.standard/1.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/unwind.live.basic.standard/2.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/unwind.live.basic.standard/3.json"
+      ],
+      "summary": {
+        "count": 3,
+        "max": 998.0,
+        "median": 995.0,
+        "min": 992.0,
+        "range": 6.0
+      },
+      "unit": "ms"
+    },
+    {
+      "arm": "single",
+      "case_id": "unwind.snapshot.basic.large",
+      "metric": "completion_ms",
+      "sample_evidence": [
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/unwind.snapshot.basic.large/1.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/unwind.snapshot.basic.large/2.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/unwind.snapshot.basic.large/3.json"
+      ],
+      "summary": {
+        "count": 3,
+        "max": 31351.0,
+        "median": 30156.0,
+        "min": 28689.0,
+        "range": 2662.0
+      },
+      "unit": "ms"
+    },
+    {
+      "arm": "single",
+      "case_id": "unwind.snapshot.basic.small",
+      "metric": "completion_ms",
+      "sample_evidence": [
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/unwind.snapshot.basic.small/1.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/unwind.snapshot.basic.small/2.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/unwind.snapshot.basic.small/3.json"
+      ],
+      "summary": {
+        "count": 3,
+        "max": 34692.0,
+        "median": 32524.0,
+        "min": 31306.0,
+        "range": 3386.0
+      },
+      "unit": "ms"
+    },
+    {
+      "arm": "single",
+      "case_id": "unwind.snapshot.basic.standard",
+      "metric": "completion_ms",
+      "sample_evidence": [
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/unwind.snapshot.basic.standard/1.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/unwind.snapshot.basic.standard/2.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/unwind.snapshot.basic.standard/3.json"
+      ],
+      "summary": {
+        "count": 3,
+        "max": 42103.0,
+        "median": 41081.0,
+        "min": 40903.0,
+        "range": 1200.0
+      },
+      "unit": "ms"
+    },
+    {
+      "arm": "single",
+      "case_id": "unwind.snapshot.basic.wide",
+      "metric": "completion_ms",
+      "sample_evidence": [
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/unwind.snapshot.basic.wide/1.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/unwind.snapshot.basic.wide/2.json",
+        "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/unwind.snapshot.basic.wide/3.json"
+      ],
+      "summary": {
+        "count": 3,
+        "max": 37672.0,
+        "median": 37442.0,
+        "min": 37333.0,
+        "range": 339.0
+      },
+      "unit": "ms"
+    }
+  ],
+  "paused_case_issue": "https://github.com/tapstate/tapstate/issues/1352",
+  "previous_sha256": "672fbc892dc88d194dce52211aeb45b2fdccabc097c581e811a638ca08db9b0a",
+  "previous_version": "sync-2026-11-25-v1",
+  "source_dispositions": {
+    "accepted-candidate": 58,
+    "accepted-evidence": 6,
+    "accepted-unavailable": 57,
+    "deferred": 2,
+    "handed-off": 4,
+    "verified-unavailable": 4
+  },
+  "status": "accepted",
+  "version": "sync-2026-11-30-v2"
+}

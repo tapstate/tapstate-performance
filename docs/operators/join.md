@@ -2,19 +2,23 @@
 
 ## `ubuntu-24.04-x64-op`
 
-Baseline [`sync-2026-11-25-v1`](https://github.com/tapstate/tapstate-performance/blob/f33a9f5a80625fa85baba7880b2d12bbb8a95b1f/baselines/ubuntu-24.04-x64-op/sync-2026-11-25-v1/baseline.json).
+Baseline [`sync-2026-11-30-v2`](https://github.com/tapstate/tapstate-performance/blob/5e94b36a6557a40b92a08c09a79e8b4ac5b6bc64/baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/baseline.json).
 
 Comparison rules `1`.
 
 ### `join.backlog.basic.standard@1`
 
-backlog-throughput · formal · 10,000 configured rows · 30,000 backlog events · Intel(R) Xeon(R) 6975P-C · ubuntu24 20261116.133.1 · JDK 21.0.13+9-LTS.
+backlog-throughput · formal · 10,000 configured rows · 30,000 backlog events · AMD EPYC 9V45 96-Core Processor · ubuntu24 20261122.23.1 · JDK 21.0.13+9-LTS.
 
-Measured 2026-11-25 in run 45544961925, attempt 1, at `e861698ed7dd419b9c16c7fd3012bf7c72e03765`.
+Measured 2026-11-28 in run 46153029759, attempt 1, at `cc00bd0591262c7eb94997d8818d397a5f2f6184`.
+
+First reference. Measured 2026-11-25 in run 45544961925, attempt 1, at `e861698ed7dd419b9c16c7fd3012bf7c72e03765`.
+
+
 
 | Arm / metric | Median or evidence gap | Range and repeats | Change from first | Evidence |
 |---|---|---|---|---|
-| `single` / `completion_ms` | insufficient-source-end-evidence | | | |
+| `single` / `completion_ms`<br>pipeline, completion, source tails and target writer acknowledgements, dimensions 1,000, facts 10,000 | 180652 ms | 179522 to 183698 ms · 3 repeats | Incompatible conditions | [Repeat 1](https://github.com/tapstate/tapstate-performance/blob/5e94b36a6557a40b92a08c09a79e8b4ac5b6bc64/baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/join.backlog.basic.standard/1.json), [Repeat 2](https://github.com/tapstate/tapstate-performance/blob/5e94b36a6557a40b92a08c09a79e8b4ac5b6bc64/baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/join.backlog.basic.standard/2.json), [Repeat 3](https://github.com/tapstate/tapstate-performance/blob/5e94b36a6557a40b92a08c09a79e8b4ac5b6bc64/baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/join.backlog.basic.standard/3.json) |
 | `single` / `op.rss_peak_bytes` | No qualified OP phase RSS sampling | | | |
 
 ### `join.lifecycle.release.standard@2`
@@ -57,15 +61,19 @@ Measured 2026-11-25 in run 45544961925, attempt 1, at `e861698ed7dd419b9c16c7fd3
 
 ### `join.live.hot-update.standard@1`
 
-live-latency · formal · 5,000 configured rows · 5 events/s for 300 s · Intel(R) Xeon(R) 6975P-C · ubuntu24 20261116.133.1 · JDK 21.0.13+9-LTS.
+live-latency · formal · 5,000 configured rows · 5 events/s for 300 s · Intel(R) Xeon(R) 6975P-C · ubuntu24 20261122.23.1 · JDK 21.0.13+9-LTS.
 
-Measured 2026-11-25 in run 45544961925, attempt 1, at `e861698ed7dd419b9c16c7fd3012bf7c72e03765`.
+Measured 2026-11-29 in run 46261089834, attempt 1, at `72540a27c4e05105fa13d1d2f6c7a198423307e4`.
+
+First reference. Measured 2026-11-25 in run 45544961925, attempt 1, at `e861698ed7dd419b9c16c7fd3012bf7c72e03765`.
+
+
 
 | Arm / metric | Median or evidence gap | Range and repeats | Change from first | Evidence |
 |---|---|---|---|---|
-| `hot` / `endpoint_p95_ms` | insufficient-event-correlation | | | |
+| `hot` / `endpoint_p95_ms`<br>target endpoint, live, correlated-join-dimension-group-to-target-v1, dimensions 5,000, facts 50,000 | 949 ms | 946 to 952 ms · 3 repeats | Incompatible conditions | [Repeat 1](https://github.com/tapstate/tapstate-performance/blob/5e94b36a6557a40b92a08c09a79e8b4ac5b6bc64/baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/join.live.hot-update.standard/1/hot.json), [Repeat 2](https://github.com/tapstate/tapstate-performance/blob/5e94b36a6557a40b92a08c09a79e8b4ac5b6bc64/baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/join.live.hot-update.standard/2/hot.json), [Repeat 3](https://github.com/tapstate/tapstate-performance/blob/5e94b36a6557a40b92a08c09a79e8b4ac5b6bc64/baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/join.live.hot-update.standard/3/hot.json) |
 | `hot` / `op.rss_peak_bytes` | No qualified OP phase RSS sampling | | | |
-| `uniform` / `endpoint_p95_ms` | insufficient-event-correlation | | | |
+| `uniform` / `endpoint_p95_ms`<br>target endpoint, live, correlated-join-dimension-group-to-target-v1, dimensions 5,000, facts 50,000 | 951 ms | 948 to 957 ms · 3 repeats | Incompatible conditions | [Repeat 1](https://github.com/tapstate/tapstate-performance/blob/5e94b36a6557a40b92a08c09a79e8b4ac5b6bc64/baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/join.live.hot-update.standard/1/uniform.json), [Repeat 2](https://github.com/tapstate/tapstate-performance/blob/5e94b36a6557a40b92a08c09a79e8b4ac5b6bc64/baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/join.live.hot-update.standard/2/uniform.json), [Repeat 3](https://github.com/tapstate/tapstate-performance/blob/5e94b36a6557a40b92a08c09a79e8b4ac5b6bc64/baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/join.live.hot-update.standard/3/uniform.json) |
 | `uniform` / `op.rss_peak_bytes` | No qualified OP phase RSS sampling | | | |
 
 ### `join.live.hot-update.wide@2`
@@ -93,21 +101,27 @@ Measured 2026-11-25 in run 45544961925, attempt 1, at `e861698ed7dd419b9c16c7fd3
 
 ### `join.live.steady-state.standard@2`
 
-`failed` · io.tapstate.e2e.BenchmarkRunIT$Unverified: The operator live source window was incomplete
+live-latency · formal · 10,000 configured rows · 100 events/s for 300 s · Intel(R) Xeon(R) 6975P-C · ubuntu24 20261122.23.1 · JDK 21.0.13+9-LTS.
 
-Measured 2026-11-25 in run 45544961925, attempt 1, at `e861698ed7dd419b9c16c7fd3012bf7c72e03765`.
-
-[Evidence 1](https://github.com/tapstate/tapstate-performance/blob/f33a9f5a80625fa85baba7880b2d12bbb8a95b1f/baselines/ubuntu-24.04-x64-op/sync-2026-11-25-v1/evidence/join.live.steady-state.standard/status.json)
-
-### `join.snapshot.basic.large@1`
-
-snapshot · formal · 10,000 configured rows · Intel(R) Xeon(R) 6975P-C · ubuntu24 20261116.133.1 · JDK 21.0.13+9-LTS.
-
-Measured 2026-11-25 in run 45544961925, attempt 1, at `e861698ed7dd419b9c16c7fd3012bf7c72e03765`.
+Measured 2026-11-28 in run 46104742263, attempt 1, at `77674a8a48113d89730b07cfdb9cf2f2848a3287`.
 
 | Arm / metric | Median or evidence gap | Range and repeats | Change from first | Evidence |
 |---|---|---|---|---|
-| `single` / `completion_ms` | monotonic observed upper bound including telemetry publication and polling | | | |
+| `single` / `measurement.rss_peak_bytes`<br>OP process, measurement, procfs process status, dimensions 1,000, facts 10,000 | 794075136 B | 793649152 to 814891008 B · 3 repeats | Same reference | [Repeat 1](https://github.com/tapstate/tapstate-performance/blob/5e94b36a6557a40b92a08c09a79e8b4ac5b6bc64/baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/join.live.steady-state.standard/1.json), [Repeat 2](https://github.com/tapstate/tapstate-performance/blob/5e94b36a6557a40b92a08c09a79e8b4ac5b6bc64/baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/join.live.steady-state.standard/2.json), [Repeat 3](https://github.com/tapstate/tapstate-performance/blob/5e94b36a6557a40b92a08c09a79e8b4ac5b6bc64/baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/join.live.steady-state.standard/3.json) |
+
+### `join.snapshot.basic.large@1`
+
+snapshot · formal · 10,000 configured rows · AMD EPYC 9V74 80-Core Processor · ubuntu24 20261122.23.1 · JDK 21.0.13+9-LTS.
+
+Measured 2026-11-28 in run 46151439530, attempt 1, at `2dd7f8ff30c427d090157c46080e0222a85fd677`.
+
+First reference. Measured 2026-11-25 in run 45544961925, attempt 1, at `e861698ed7dd419b9c16c7fd3012bf7c72e03765`.
+
+
+
+| Arm / metric | Median or evidence gap | Range and repeats | Change from first | Evidence |
+|---|---|---|---|---|
+| `single` / `completion_ms`<br>pipeline, completion, snapshot source reads and target writer acknowledgements, dimensions 1,000, facts 10,000 | 114345 ms | 107545 to 118171 ms · 3 repeats | Incompatible conditions | [Repeat 1](https://github.com/tapstate/tapstate-performance/blob/5e94b36a6557a40b92a08c09a79e8b4ac5b6bc64/baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/join.snapshot.basic.large/1.json), [Repeat 2](https://github.com/tapstate/tapstate-performance/blob/5e94b36a6557a40b92a08c09a79e8b4ac5b6bc64/baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/join.snapshot.basic.large/2.json), [Repeat 3](https://github.com/tapstate/tapstate-performance/blob/5e94b36a6557a40b92a08c09a79e8b4ac5b6bc64/baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/join.snapshot.basic.large/3.json) |
 | `single` / `op.rss_peak_bytes` | No qualified OP phase RSS sampling | | | |
 
 ### `join.snapshot.basic.small@1`
@@ -128,11 +142,15 @@ Measured 2026-11-25 in run 45544961925, attempt 1, at `e861698ed7dd419b9c16c7fd3
 
 ### `join.snapshot.basic.wide@1`
 
-snapshot · formal · 25,000 configured rows · Intel(R) Xeon(R) 6975P-C · ubuntu24 20261116.133.1 · JDK 21.0.13+9-LTS.
+snapshot · formal · 25,000 configured rows · INTEL(R) XEON(R) PLATINUM 8573C · ubuntu24 20261122.23.1 · JDK 21.0.13+9-LTS.
 
-Measured 2026-11-25 in run 45544961925, attempt 1, at `e861698ed7dd419b9c16c7fd3012bf7c72e03765`.
+Measured 2026-11-28 in run 46151439530, attempt 1, at `2dd7f8ff30c427d090157c46080e0222a85fd677`.
+
+First reference. Measured 2026-11-25 in run 45544961925, attempt 1, at `e861698ed7dd419b9c16c7fd3012bf7c72e03765`.
+
+
 
 | Arm / metric | Median or evidence gap | Range and repeats | Change from first | Evidence |
 |---|---|---|---|---|
-| `single` / `completion_ms` | monotonic observed upper bound including telemetry publication and polling | | | |
+| `single` / `completion_ms`<br>pipeline, completion, snapshot source reads and target writer acknowledgements, dimensions 2,500, facts 25,000 | 255309 ms | 254021 to 258863 ms · 3 repeats | Incompatible conditions | [Repeat 1](https://github.com/tapstate/tapstate-performance/blob/5e94b36a6557a40b92a08c09a79e8b4ac5b6bc64/baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/join.snapshot.basic.wide/1.json), [Repeat 2](https://github.com/tapstate/tapstate-performance/blob/5e94b36a6557a40b92a08c09a79e8b4ac5b6bc64/baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/join.snapshot.basic.wide/2.json), [Repeat 3](https://github.com/tapstate/tapstate-performance/blob/5e94b36a6557a40b92a08c09a79e8b4ac5b6bc64/baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/join.snapshot.basic.wide/3.json) |
 | `single` / `op.rss_peak_bytes` | No qualified OP phase RSS sampling | | | |

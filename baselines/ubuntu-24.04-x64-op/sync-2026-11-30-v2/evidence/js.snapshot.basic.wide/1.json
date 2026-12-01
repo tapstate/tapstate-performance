@@ -1,0 +1,21 @@
+{
+  "arm": "single",
+  "attempt": 1,
+  "batch": 0,
+  "case_id": "js.snapshot.basic.wide",
+  "case_version": 1,
+  "head_sha": "5a97f0b42fdfa7346a824f0405472a372ffb74bd",
+  "manifest_sha256": "622f7ccd5cdf4fc54dc7534f9f90ec1169ce5eabdfabddec9543bbbdd35d629f",
+  "metric": "completion_ms",
+  "repeat": 1,
+  "retained_observations": [
+    {
+      "encoding": "gzip",
+      "path": "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/raw/js.snapshot.basic.wide/1/single/result.json.gz",
+      "sha256_uncompressed": "1d6a27f6c0087a964e41c8c494f6903deff8d7d67fc09fc821d1abc53177f95a"
+    }
+  ],
+  "run_id": 46122921174,
+  "target_readback_rows": 25000,
+  "value": 9623.0
+}

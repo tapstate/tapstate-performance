@@ -1,0 +1,57 @@
+{
+  "arm": "single",
+  "attempt": 1,
+  "case_id": "copy.live.basic.standard",
+  "case_version": 1,
+  "head_sha": "feb172656922df60713491db136a730958cfb278",
+  "manifest_sha256": "91e46243304a99bf68a0234f80625d718c0a8595b4d260b2bfcfde3015186b1c",
+  "metric": "endpoint_p95_ms",
+  "repeat": 1,
+  "retained_observations": [
+    {
+      "encoding": "gzip",
+      "path": "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/raw/copy.live.basic.standard/1/single/source-latency.tsv.gz",
+      "sha256_uncompressed": "450144b7fb300a065d369067510402c79ede82f34b87f1986bb4fe58c271bdda"
+    },
+    {
+      "encoding": "gzip",
+      "path": "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/raw/copy.live.basic.standard/1/single/source-latency.tsv.ack.gz",
+      "sha256_uncompressed": "6a36bb2d18b19899f53b55a2916c7bb1f5f2d305ec5a9d52cbd105e82f46a99b"
+    }
+  ],
+  "run_id": 45988776566,
+  "target_readback_rows": 34750,
+  "value": 990.0,
+  "verified_run": {
+    "actual_rates": {
+      "source_window": 100.0,
+      "warmup": 100.0
+    },
+    "actual_readback_rows": 34750,
+    "confirmed": {
+      "source_window": 30000,
+      "warmup": 3000
+    },
+    "coverage": 1.0,
+    "event_window_end_exclusive_ms": 1795778832000,
+    "event_window_start_ms": 1795778531000,
+    "minimum_coverage": 0.9990000000000001,
+    "p50_ms": 541,
+    "p95_minimum_samples": 600,
+    "p95_ms": 990,
+    "p99_ms": 1031,
+    "planned": {
+      "source_window": 30000,
+      "warmup": 3000
+    },
+    "repeat": 1,
+    "source_clock_resolution_ms": 1000,
+    "source_trace_sha256": "450144b7fb300a065d369067510402c79ede82f34b87f1986bb4fe58c271bdda",
+    "source_window_protocol": "deadline-actual-events-v1",
+    "target_drain_seconds": 60,
+    "target_readback_rows": 34750,
+    "target_trace_sha256": "6a36bb2d18b19899f53b55a2916c7bb1f5f2d305ec5a9d52cbd105e82f46a99b",
+    "valid": 30000,
+    "writes_finished_at": "2026-11-27T11:27:11.104854664Z"
+  }
+}

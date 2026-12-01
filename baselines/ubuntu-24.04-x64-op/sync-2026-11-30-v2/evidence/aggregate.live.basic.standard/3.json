@@ -1,0 +1,36 @@
+{
+  "arm": "single",
+  "attempt": 1,
+  "batch": 0,
+  "case_id": "aggregate.live.basic.standard",
+  "case_version": 1,
+  "head_sha": "2633d84f48daeb672a1c2bc16c70362bf0610907",
+  "manifest_sha256": "528bbbb94e668e0b85689d9b057bcf1ccd1f690b5944c974f3926e2f2d371a28",
+  "metric": "endpoint_p95_ms",
+  "repeat": 3,
+  "retained_observations": [
+    {
+      "encoding": "gzip",
+      "path": "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/raw/aggregate.live.basic.standard/3/single/result.json.gz",
+      "sha256_uncompressed": "d49a3c19ef6c52cf0db87d8594dcb4e9f134350c4995031579c3a5016a750d68"
+    },
+    {
+      "encoding": "gzip",
+      "path": "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/raw/aggregate.live.basic.standard/3/single/source-latency.tsv.gz",
+      "sha256_uncompressed": "618b274e6cd3f8f53d270af4d4726cd37726014879dcb4d69593b41b22caa7bd"
+    },
+    {
+      "encoding": "gzip",
+      "path": "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/raw/aggregate.live.basic.standard/3/single/source-latency.tsv.ack.gz",
+      "sha256_uncompressed": "752b1b25d1956737ee49e4b774d51ab15647d47f5f46ad8c74f2544e921335b4"
+    },
+    {
+      "encoding": "gzip",
+      "path": "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/raw/aggregate.live.basic.standard/3/single/verified-groups.tsv.gz",
+      "sha256_uncompressed": "7bfde018f92cca9fe87077d4593f8a0e96e997b912d50f14010e4482fa945449"
+    }
+  ],
+  "run_id": 46232363664,
+  "target_readback_rows": 8,
+  "value": 1002.0
+}

@@ -1,0 +1,21 @@
+{
+  "arm": "single",
+  "attempt": 1,
+  "batch": 0,
+  "case_id": "js.live.basic.standard",
+  "case_version": 1,
+  "head_sha": "01dd53a18b2635c073fd2d87961167fe24d79d2b",
+  "manifest_sha256": "cffe48ec58e80f317457f25206deba809ff804f00dd38fd75c92c5c901093333",
+  "metric": "endpoint_p95_ms",
+  "repeat": 2,
+  "retained_observations": [
+    {
+      "encoding": "gzip",
+      "path": "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/raw/js.live.basic.standard/2/single/result.json.gz",
+      "sha256_uncompressed": "94624f1ed72ba9d3b3f7e23ab20c097b1ee2bf4db8ea331c1222c67cbf84e438"
+    }
+  ],
+  "run_id": 46126573121,
+  "target_readback_rows": 34747,
+  "value": 990.0
+}

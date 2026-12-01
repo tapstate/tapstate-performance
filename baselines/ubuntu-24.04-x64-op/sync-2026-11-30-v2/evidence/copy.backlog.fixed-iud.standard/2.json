@@ -1,0 +1,31 @@
+{
+  "arm": "single",
+  "attempt": 1,
+  "batch": 0,
+  "case_id": "copy.backlog.fixed-iud.standard",
+  "case_version": 1,
+  "head_sha": "d039eb196d2a4fd67c1024c6711a1d9152b790ec",
+  "manifest_sha256": "fc888df3f21f6f76264d5d233e699867c7647567f2bf05e54df3b3738a7fce01",
+  "metric": "completion_ms",
+  "repeat": 2,
+  "retained_observations": [
+    {
+      "encoding": "gzip",
+      "path": "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/raw/copy.backlog.fixed-iud.standard/2/single/result.json.gz",
+      "sha256_uncompressed": "33b8f36b13a3191948def38c4fd27b8ce364ca12e9ee519aab6c2c70ef210660"
+    },
+    {
+      "encoding": "gzip",
+      "path": "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/raw/copy.backlog.fixed-iud.standard/2/single/source-backlog.tsv.gz",
+      "sha256_uncompressed": "4cfe5805fc981cbbcf82ec9216eb0fd003fdcee0be803257c65a7d3646bdaa96"
+    },
+    {
+      "encoding": "gzip",
+      "path": "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/evidence/raw/copy.backlog.fixed-iud.standard/2/single/source-backlog.tsv.ack.gz",
+      "sha256_uncompressed": "11cb326e00bfb7141942a07cad6b4c8c77bcf28ecac354b1737be25dfc4909e5"
+    }
+  ],
+  "run_id": 46110893767,
+  "target_readback_rows": 32500,
+  "value": 12750.0
+}
