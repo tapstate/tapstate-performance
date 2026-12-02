@@ -1,0 +1,17 @@
+route,config_delay_ms,ms1,ms2,ms3
+/api/auth/me,0,83,73,85
+/api/auth/me,70,656,624,684
+/api/cluster/context,0,81,64,77
+/api/cluster/context,70,710,610,696
+/api/pipelines,0,47,51,46
+/api/pipelines,70,452,488,460
+/api/pipelines/latency-flow,0,48,67,56
+/api/pipelines/latency-flow,70,601,623,623
+/api/pipelines/latency-flow/status,0,70,75,73
+/api/pipelines/latency-flow/status,70,777,749,827
+/api/storage/status,0,46,45,56
+/api/storage/status,70,855,863,860
+/api/views,0,74,94,81
+/api/views,70,761,780,775
+/auth/exchange,0,42,32,42
+/auth/exchange,70,555,543,511
