@@ -3,6 +3,10 @@
 Reproducible performance benchmarks for [Tapstate](https://github.com/tapstate/tapstate). Each folder holds one
 benchmark: its results, the harness and scripts that produced them, and the steps to run it again.
 
+## Cluster HTTP response times
+
+[Compare a feature build with the eight-route reference and hosted Overview measurements](http/cluster-2026-12-02/README.md).
+
 ## Synchronization baselines
 
 - [Performance by operator](docs/operators/README.md)
