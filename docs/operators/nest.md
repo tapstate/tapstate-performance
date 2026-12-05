@@ -2,7 +2,7 @@
 
 ## `ubuntu-24.04-x64-op`
 
-Baseline [`sync-2026-11-30-v2`](https://github.com/tapstate/tapstate-performance/blob/5e94b36a6557a40b92a08c09a79e8b4ac5b6bc64/baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/baseline.json).
+Baseline [`sync-2026-12-05-v3`](https://github.com/tapstate/tapstate-performance/blob/8e5f0a0daba2745b8afbceea8a665a9523033206/baselines/ubuntu-24.04-x64-op/sync-2026-12-05-v3/baseline.json).
 
 Comparison rules `1`.
 
