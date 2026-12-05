@@ -1,0 +1,31 @@
+{
+  "arm": "single",
+  "attempt": 1,
+  "batch": 0,
+  "case_id": "filter.snapshot.basic.large",
+  "case_version": 1,
+  "head_sha": "80ccce3ac48e19c31e11f6437e6617e997e993be",
+  "manifest_sha256": "8e51758a288c216615e22d7ebe2db6aa73211ce12d597bdf9346853f9f470fd8",
+  "metric": "completion_ms",
+  "repeat": 3,
+  "retained_observations": [
+    {
+      "encoding": "gzip",
+      "path": "baselines/ubuntu-24.04-x64-op/sync-2026-12-05-v3/evidence/raw/filter.snapshot.basic.large/3/single/result.json.gz",
+      "sha256_uncompressed": "06b05ff72fa7020f9dc29ee9e6f7f98d119c81e98d60c2bd91ba32ea652e7701"
+    },
+    {
+      "encoding": "gzip",
+      "path": "baselines/ubuntu-24.04-x64-op/sync-2026-12-05-v3/evidence/raw/filter.snapshot.basic.large/3/single/snapshot-writes.tsv.gz",
+      "sha256_uncompressed": "93c2b0dc47f388f90f67bb739b4b43538fe1e884387cb7902c931a139da5d49b"
+    },
+    {
+      "encoding": "gzip",
+      "path": "baselines/ubuntu-24.04-x64-op/sync-2026-12-05-v3/evidence/raw/filter.snapshot.basic.large/3/single/snapshot-writes.tsv.ack.gz",
+      "sha256_uncompressed": "312077e3b40b97a078de9cfbfc822e4d688a5c3a75300dbf5fa8213389794d21"
+    }
+  ],
+  "run_id": 47484783197,
+  "target_readback_rows": 5000,
+  "value": 6283.0
+}

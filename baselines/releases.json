@@ -1,6 +1,6 @@
 {
   "active": {
-    "ubuntu-24.04-x64-op": "sync-2026-11-30-v2"
+    "ubuntu-24.04-x64-op": "sync-2026-12-05-v3"
   },
   "schema_version": 1,
   "versions": {
@@ -19,6 +19,14 @@
       "id": "tapstate-sync",
       "path": "baselines/ubuntu-24.04-x64-op/sync-2026-11-30-v2/baseline.json",
       "sha256": "0ab4254194fb7b7fe22abd1c43333f30dd42740dc693dd9d73d525459a2ab6fb"
+    },
+    "sync-2026-12-05-v3": {
+      "code_sha": "80ccce3ac48e19c31e11f6437e6617e997e993be",
+      "commit": "8e5f0a0daba2745b8afbceea8a665a9523033206",
+      "environment": "ubuntu-24.04-x64-op",
+      "id": "tapstate-sync",
+      "path": "baselines/ubuntu-24.04-x64-op/sync-2026-12-05-v3/baseline.json",
+      "sha256": "e6511e9da1e7c195cf4021592bce66d6371e94690bae93732ad7aa78c2141fc1"
     }
   }
 }
