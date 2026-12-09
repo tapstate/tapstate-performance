@@ -1,0 +1,336 @@
+{
+  "comparison": "Keep existing rules",
+  "formula": "Ceiling in MiB of the maximum qualified snapshot RSS multiplied by 1.20",
+  "image": "mongo@sha256:9cd8fe3671ece58fce719a18daf16aab516a971f5f5ba59bed330ae10778c20f",
+  "primary_measurement": {
+    "attempt": 1,
+    "code_sha": "9f9bb3669426d78a1741c49dc6fa09af5a3a43ed",
+    "manifest_sha256": "af38cc010f25b909d525b6cbb090a82d6c80272df4383c51df23ca5da8a439f7",
+    "measured_on": "2026-12-09",
+    "report_sha256": "9dde1518a85ddcb4b9098bb897b2fb917f7a94da5c438c3643ec7ecf2985b45b",
+    "run_id": 48226374699
+  },
+  "rss": [
+    {
+      "arm": "single",
+      "budget_version": 2,
+      "case_id": "copy.snapshot.basic.wide",
+      "limit_bytes": 1428160512,
+      "limit_mib": 1362,
+      "metric": "snapshot.rss_peak_bytes",
+      "peak_bytes": 1189425152,
+      "samples": [
+        {
+          "cpu": "Intel(R) Xeon(R) 6975P-C",
+          "repeat": 1,
+          "result": {
+            "artifact": "performance-batch-1-4",
+            "artifact_id": 16244773411,
+            "result_path": "run/copy.snapshot.basic.wide/1/result.json"
+          },
+          "retained_observation": {
+            "encoding": "gzip",
+            "path": "baselines/ubuntu-24.04-x64-op/sync-2026-12-09-v4/evidence/rss-calibration/48216225366/copy.snapshot.basic.wide/1/result.json.gz",
+            "sha256_uncompressed": "84e68f4db7819213f5be8de76eb32769745919c8b8fb771ad6d25fecd48dd247"
+          },
+          "run_id": 48216225366,
+          "value_bytes": 1179951104
+        },
+        {
+          "cpu": "Intel(R) Xeon(R) 6975P-C",
+          "repeat": 2,
+          "result": {
+            "artifact": "performance-batch-1-4",
+            "artifact_id": 16244773411,
+            "result_path": "run/copy.snapshot.basic.wide/2/result.json"
+          },
+          "retained_observation": {
+            "encoding": "gzip",
+            "path": "baselines/ubuntu-24.04-x64-op/sync-2026-12-09-v4/evidence/rss-calibration/48216225366/copy.snapshot.basic.wide/2/result.json.gz",
+            "sha256_uncompressed": "0ee95b323a47d05ee772c5970145f13db3bf16800248f04aa90381130a353ffb"
+          },
+          "run_id": 48216225366,
+          "value_bytes": 1183215616
+        },
+        {
+          "cpu": "Intel(R) Xeon(R) 6975P-C",
+          "repeat": 3,
+          "result": {
+            "artifact": "performance-batch-1-4",
+            "artifact_id": 16244773411,
+            "result_path": "run/copy.snapshot.basic.wide/3/result.json"
+          },
+          "retained_observation": {
+            "encoding": "gzip",
+            "path": "baselines/ubuntu-24.04-x64-op/sync-2026-12-09-v4/evidence/rss-calibration/48216225366/copy.snapshot.basic.wide/3/result.json.gz",
+            "sha256_uncompressed": "e6bd2ceea6bac329f266c2fd5f8427e416b7e39a093282f2d6bc66302918a668"
+          },
+          "run_id": 48216225366,
+          "value_bytes": 1187401728
+        },
+        {
+          "cpu": "AMD EPYC 9V74 80-Core Processor",
+          "repeat": 1,
+          "result": {
+            "artifact": "performance-batch-1-4",
+            "artifact_id": 16250925516,
+            "result_path": "run/copy.snapshot.basic.wide/1/result.json"
+          },
+          "retained_observation": {
+            "encoding": "gzip",
+            "path": "baselines/ubuntu-24.04-x64-op/sync-2026-12-09-v4/evidence/raw/copy.snapshot.basic.wide/1/result.json.gz",
+            "sha256_uncompressed": "62069383408e4807604da44d727d8a84621defaec73a126fd66e1dd3ac30090a"
+          },
+          "run_id": 48226374699,
+          "value_bytes": 1188708352
+        },
+        {
+          "cpu": "AMD EPYC 9V74 80-Core Processor",
+          "repeat": 2,
+          "result": {
+            "artifact": "performance-batch-1-4",
+            "artifact_id": 16250925516,
+            "result_path": "run/copy.snapshot.basic.wide/2/result.json"
+          },
+          "retained_observation": {
+            "encoding": "gzip",
+            "path": "baselines/ubuntu-24.04-x64-op/sync-2026-12-09-v4/evidence/raw/copy.snapshot.basic.wide/2/result.json.gz",
+            "sha256_uncompressed": "dda6e0dccaf77d6239661d84ba8f6311c8a9296efa053ea8091e5be9bc928989"
+          },
+          "run_id": 48226374699,
+          "value_bytes": 1189048320
+        },
+        {
+          "cpu": "AMD EPYC 9V74 80-Core Processor",
+          "repeat": 3,
+          "result": {
+            "artifact": "performance-batch-1-4",
+            "artifact_id": 16250925516,
+            "result_path": "run/copy.snapshot.basic.wide/3/result.json"
+          },
+          "retained_observation": {
+            "encoding": "gzip",
+            "path": "baselines/ubuntu-24.04-x64-op/sync-2026-12-09-v4/evidence/raw/copy.snapshot.basic.wide/3/result.json.gz",
+            "sha256_uncompressed": "8121506cdc0067a98acabda2dcadb809ba1391807210de4ce12f4a86f7e9fbc1"
+          },
+          "run_id": 48226374699,
+          "value_bytes": 1189425152
+        }
+      ]
+    },
+    {
+      "arm": "ordinary",
+      "budget_version": 2,
+      "case_id": "nest.snapshot.fanout.wide",
+      "limit_bytes": 2099249152,
+      "limit_mib": 2002,
+      "metric": "snapshot.rss_peak_bytes",
+      "peak_bytes": 1748975616,
+      "samples": [
+        {
+          "cpu": "Intel(R) Xeon(R) 6975P-C",
+          "repeat": 1,
+          "result": {
+            "artifact": "performance-batch-1-5",
+            "artifact_id": 16244704841,
+            "result_path": "run/nest.snapshot.fanout.wide/1/result.json"
+          },
+          "retained_observation": {
+            "encoding": "gzip",
+            "path": "baselines/ubuntu-24.04-x64-op/sync-2026-12-09-v4/evidence/rss-calibration/48216225366/nest.snapshot.fanout.wide/1/result.json.gz",
+            "sha256_uncompressed": "47cc7ba46e5809f2782ebffed0f12efda157589e3492559ed293eae5407b2f02"
+          },
+          "run_id": 48216225366,
+          "value_bytes": 1575337984
+        },
+        {
+          "cpu": "Intel(R) Xeon(R) 6975P-C",
+          "repeat": 2,
+          "result": {
+            "artifact": "performance-batch-1-5",
+            "artifact_id": 16244704841,
+            "result_path": "run/nest.snapshot.fanout.wide/2/result.json"
+          },
+          "retained_observation": {
+            "encoding": "gzip",
+            "path": "baselines/ubuntu-24.04-x64-op/sync-2026-12-09-v4/evidence/rss-calibration/48216225366/nest.snapshot.fanout.wide/2/result.json.gz",
+            "sha256_uncompressed": "ed156a2a5c1c2d7178d6de145061c0654c3b72481aa8af086e4c0f05e09d1276"
+          },
+          "run_id": 48216225366,
+          "value_bytes": 1542455296
+        },
+        {
+          "cpu": "Intel(R) Xeon(R) 6975P-C",
+          "repeat": 3,
+          "result": {
+            "artifact": "performance-batch-1-5",
+            "artifact_id": 16244704841,
+            "result_path": "run/nest.snapshot.fanout.wide/3/result.json"
+          },
+          "retained_observation": {
+            "encoding": "gzip",
+            "path": "baselines/ubuntu-24.04-x64-op/sync-2026-12-09-v4/evidence/rss-calibration/48216225366/nest.snapshot.fanout.wide/3/result.json.gz",
+            "sha256_uncompressed": "76a2dc2e4b2fb14342aaedc3171ea586aa00e84fdbdaa0479336e702b817342c"
+          },
+          "run_id": 48216225366,
+          "value_bytes": 1748975616
+        },
+        {
+          "cpu": "AMD EPYC 7763 64-Core Processor",
+          "repeat": 1,
+          "result": {
+            "artifact": "performance-batch-1-5",
+            "artifact_id": 16252313494,
+            "result_path": "run/nest.snapshot.fanout.wide/1/result.json"
+          },
+          "retained_observation": {
+            "encoding": "gzip",
+            "path": "baselines/ubuntu-24.04-x64-op/sync-2026-12-09-v4/evidence/raw/nest.snapshot.fanout.wide/1/result.json.gz",
+            "sha256_uncompressed": "a7d66844272f4a7b02bc21147adbff735e02b0f29e0f64704d171a96d17f0494"
+          },
+          "run_id": 48226374699,
+          "value_bytes": 1605591040
+        },
+        {
+          "cpu": "AMD EPYC 7763 64-Core Processor",
+          "repeat": 2,
+          "result": {
+            "artifact": "performance-batch-1-5",
+            "artifact_id": 16252313494,
+            "result_path": "run/nest.snapshot.fanout.wide/2/result.json"
+          },
+          "retained_observation": {
+            "encoding": "gzip",
+            "path": "baselines/ubuntu-24.04-x64-op/sync-2026-12-09-v4/evidence/raw/nest.snapshot.fanout.wide/2/result.json.gz",
+            "sha256_uncompressed": "88297838781a61f66f9867384187867474b0ef5f6c2ce9c691c141b37626673c"
+          },
+          "run_id": 48226374699,
+          "value_bytes": 1542438912
+        },
+        {
+          "cpu": "AMD EPYC 7763 64-Core Processor",
+          "repeat": 3,
+          "result": {
+            "artifact": "performance-batch-1-5",
+            "artifact_id": 16252313494,
+            "result_path": "run/nest.snapshot.fanout.wide/3/result.json"
+          },
+          "retained_observation": {
+            "encoding": "gzip",
+            "path": "baselines/ubuntu-24.04-x64-op/sync-2026-12-09-v4/evidence/raw/nest.snapshot.fanout.wide/3/result.json.gz",
+            "sha256_uncompressed": "8d74c8592b38fa27c5dc39ef3f58034422bf2960da5ee69627d4e67b5c5a9b39"
+          },
+          "run_id": 48226374699,
+          "value_bytes": 1553113088
+        }
+      ]
+    },
+    {
+      "arm": "high-fanout",
+      "budget_version": 2,
+      "case_id": "nest.snapshot.fanout.wide",
+      "limit_bytes": 2472542208,
+      "limit_mib": 2358,
+      "metric": "snapshot.rss_peak_bytes",
+      "peak_bytes": 2060156928,
+      "samples": [
+        {
+          "cpu": "Intel(R) Xeon(R) 6975P-C",
+          "repeat": 1,
+          "result": {
+            "artifact": "performance-batch-1-5",
+            "artifact_id": 16244704841,
+            "result_path": "run/nest.snapshot.fanout.wide/1/result.json"
+          },
+          "retained_observation": {
+            "encoding": "gzip",
+            "path": "baselines/ubuntu-24.04-x64-op/sync-2026-12-09-v4/evidence/rss-calibration/48216225366/nest.snapshot.fanout.wide/1/result.json.gz",
+            "sha256_uncompressed": "47cc7ba46e5809f2782ebffed0f12efda157589e3492559ed293eae5407b2f02"
+          },
+          "run_id": 48216225366,
+          "value_bytes": 2035306496
+        },
+        {
+          "cpu": "Intel(R) Xeon(R) 6975P-C",
+          "repeat": 2,
+          "result": {
+            "artifact": "performance-batch-1-5",
+            "artifact_id": 16244704841,
+            "result_path": "run/nest.snapshot.fanout.wide/2/result.json"
+          },
+          "retained_observation": {
+            "encoding": "gzip",
+            "path": "baselines/ubuntu-24.04-x64-op/sync-2026-12-09-v4/evidence/rss-calibration/48216225366/nest.snapshot.fanout.wide/2/result.json.gz",
+            "sha256_uncompressed": "ed156a2a5c1c2d7178d6de145061c0654c3b72481aa8af086e4c0f05e09d1276"
+          },
+          "run_id": 48216225366,
+          "value_bytes": 2060156928
+        },
+        {
+          "cpu": "Intel(R) Xeon(R) 6975P-C",
+          "repeat": 3,
+          "result": {
+            "artifact": "performance-batch-1-5",
+            "artifact_id": 16244704841,
+            "result_path": "run/nest.snapshot.fanout.wide/3/result.json"
+          },
+          "retained_observation": {
+            "encoding": "gzip",
+            "path": "baselines/ubuntu-24.04-x64-op/sync-2026-12-09-v4/evidence/rss-calibration/48216225366/nest.snapshot.fanout.wide/3/result.json.gz",
+            "sha256_uncompressed": "76a2dc2e4b2fb14342aaedc3171ea586aa00e84fdbdaa0479336e702b817342c"
+          },
+          "run_id": 48216225366,
+          "value_bytes": 2033848320
+        },
+        {
+          "cpu": "AMD EPYC 7763 64-Core Processor",
+          "repeat": 1,
+          "result": {
+            "artifact": "performance-batch-1-5",
+            "artifact_id": 16252313494,
+            "result_path": "run/nest.snapshot.fanout.wide/1/result.json"
+          },
+          "retained_observation": {
+            "encoding": "gzip",
+            "path": "baselines/ubuntu-24.04-x64-op/sync-2026-12-09-v4/evidence/raw/nest.snapshot.fanout.wide/1/result.json.gz",
+            "sha256_uncompressed": "a7d66844272f4a7b02bc21147adbff735e02b0f29e0f64704d171a96d17f0494"
+          },
+          "run_id": 48226374699,
+          "value_bytes": 2043883520
+        },
+        {
+          "cpu": "AMD EPYC 7763 64-Core Processor",
+          "repeat": 2,
+          "result": {
+            "artifact": "performance-batch-1-5",
+            "artifact_id": 16252313494,
+            "result_path": "run/nest.snapshot.fanout.wide/2/result.json"
+          },
+          "retained_observation": {
+            "encoding": "gzip",
+            "path": "baselines/ubuntu-24.04-x64-op/sync-2026-12-09-v4/evidence/raw/nest.snapshot.fanout.wide/2/result.json.gz",
+            "sha256_uncompressed": "88297838781a61f66f9867384187867474b0ef5f6c2ce9c691c141b37626673c"
+          },
+          "run_id": 48226374699,
+          "value_bytes": 2048540672
+        },
+        {
+          "cpu": "AMD EPYC 7763 64-Core Processor",
+          "repeat": 3,
+          "result": {
+            "artifact": "performance-batch-1-5",
+            "artifact_id": 16252313494,
+            "result_path": "run/nest.snapshot.fanout.wide/3/result.json"
+          },
+          "retained_observation": {
+            "encoding": "gzip",
+            "path": "baselines/ubuntu-24.04-x64-op/sync-2026-12-09-v4/evidence/raw/nest.snapshot.fanout.wide/3/result.json.gz",
+            "sha256_uncompressed": "8d74c8592b38fa27c5dc39ef3f58034422bf2960da5ee69627d4e67b5c5a9b39"
+          },
+          "run_id": 48226374699,
+          "value_bytes": 2051694592
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "arms": {
+    "single": {
+      "completion_ms": 750439.0,
+      "independent_readback_rows": 11328,
+      "metrics": [
+        {
+          "binding": {
+            "conditions": {
+              "clock_resolution_ms": 1,
+              "connector_sha256_by_id": {
+                "mongodb": "7fbdbf1ef2965053c9c5e6d28c0c21c3aa2818938ab758b965cc278d61e0c7b4",
+                "postgres": "535aaaed34594dcc9e2dd1937efc4b91865911f11de624aca555b59a609053ee"
+              },
+              "database_conditions": {
+                "op_active_processor_count": 2,
+                "op_heap_limit_mib": 1200,
+                "postgres_version": "16.16 (Debian 16.16-1.pgdg13+1)"
+              },
+              "effective_input_rows": {
+                "account_holders": 24204,
+                "accounts": 15672,
+                "card_controls": 100152,
+                "cards": 16692,
+                "cheques": 14508,
+                "crm_customers": 11328,
+                "customers": 11328,
+                "deposits": 16248,
+                "mandates": 18540,
+                "offers": 19608,
+                "service_requests": 11484,
+                "transactions": 92940
+              },
+              "protocol": "banking-snapshot-pdk-root-content-ack-v1"
+            },
+            "scope": "pipeline",
+            "source": "snapshot target writer acknowledgements",
+            "unit": "ms",
+            "window_ref": "completion"
+          },
+          "metric": "completion_ms",
+          "value": 750439.0
+        }
+      ],
+      "source_counts": {
+        "account_holders": 24204,
+        "accounts": 15672,
+        "card_controls": 100152,
+        "cards": 16692,
+        "cheques": 14508,
+        "crm_customers": 11328,
+        "customers": 11328,
+        "deposits": 16248,
+        "mandates": 18540,
+        "offers": 19608,
+        "service_requests": 11484,
+        "transactions": 92940
+      },
+      "trace_cross_check": {
+        "acknowledged_root_ids": 11328,
+        "raw_receipt_count": 188502
+      },
+      "trace_paths": [
+        "run/nest.snapshot.banking.deep/2/banking-snapshot-writes.ack"
+      ]
+    }
+  },
+  "batch": 1,
+  "case_id": "nest.snapshot.banking.deep",
+  "case_version": 2,
+  "measurement": {
+    "attempt": 1,
+    "code_sha": "9f9bb3669426d78a1741c49dc6fa09af5a3a43ed",
+    "manifest_sha256": "af38cc010f25b909d525b6cbb090a82d6c80272df4383c51df23ca5da8a439f7",
+    "measured_on": "2026-12-09",
+    "run_id": 48226374699
+  },
+  "repeat": 2,
+  "retained_observations": [
+    {
+      "encoding": "gzip",
+      "path": "baselines/ubuntu-24.04-x64-op/sync-2026-12-09-v4/evidence/raw/nest.snapshot.banking.deep/2/result.json.gz",
+      "sha256_uncompressed": "d8c1c1327dd700825fc24f1a3a5997c024f01987547384b6700f3d78da53d315"
+    }
+  ],
+  "runner": {
+    "cpu": "AMD EPYC 7763 64-Core Processor",
+    "memory_mib": 15983,
+    "mongo_images": [
+      "mongo@sha256:9cd8fe3671ece58fce719a18daf16aab516a971f5f5ba59bed330ae10778c20f"
+    ],
+    "runner_image": "ubuntu24 20261129.29.1",
+    "snapshot_tier": {
+      "jdk": "21.0.13+9-LTS",
+      "name": "github-ubuntu24-x64-4vcpu-16gb-v1"
+    }
+  },
+  "source_artifact_id": 16251249934,
+  "source_result_path": "run/nest.snapshot.banking.deep/2/result.json"
+}

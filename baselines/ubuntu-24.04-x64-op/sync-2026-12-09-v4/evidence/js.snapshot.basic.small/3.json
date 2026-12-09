@@ -1,0 +1,77 @@
+{
+  "arms": {
+    "single": {
+      "completion_ms": 108354.0,
+      "independent_readback_rows": 1200000,
+      "metrics": [
+        {
+          "binding": {
+            "conditions": {
+              "clock_resolution_ms": 1,
+              "database_conditions": {
+                "batch_size": 32,
+                "mongo_version": "7.0.50",
+                "pre_images": false,
+                "replica_set": "docker-rs",
+                "string_base_lengths": {
+                  "records": 27
+                },
+                "write_concern": "majority"
+              },
+              "effective_input_rows": {
+                "records": 1200000
+              },
+              "mongo_topology": "shared replica set",
+              "protocol": "mongo-key-preserving-snapshot-pdk-ack-v1"
+            },
+            "scope": "pipeline",
+            "source": "snapshot target writer acknowledgements",
+            "unit": "ms",
+            "window_ref": "completion"
+          },
+          "metric": "completion_ms",
+          "value": 108354.0
+        }
+      ],
+      "source_counts": {
+        "records": 1200000
+      },
+      "trace_cross_check": null,
+      "trace_paths": [
+        "run/js.snapshot.basic.small/3/snapshot-writes.tsv.ack"
+      ]
+    }
+  },
+  "batch": 5,
+  "case_id": "js.snapshot.basic.small",
+  "case_version": 2,
+  "measurement": {
+    "attempt": 1,
+    "code_sha": "9f9bb3669426d78a1741c49dc6fa09af5a3a43ed",
+    "manifest_sha256": "af38cc010f25b909d525b6cbb090a82d6c80272df4383c51df23ca5da8a439f7",
+    "measured_on": "2026-12-09",
+    "run_id": 48226374699
+  },
+  "repeat": 3,
+  "retained_observations": [
+    {
+      "encoding": "gzip",
+      "path": "baselines/ubuntu-24.04-x64-op/sync-2026-12-09-v4/evidence/raw/js.snapshot.basic.small/3/result.json.gz",
+      "sha256_uncompressed": "465c19e0085fcb5fece917424f3bfa90d4f8fa58db4b94c9160551379e9a1ccd"
+    }
+  ],
+  "runner": {
+    "cpu": "AMD EPYC 7763 64-Core Processor",
+    "memory_mib": 15983,
+    "mongo_images": [
+      "mongo@sha256:9cd8fe3671ece58fce719a18daf16aab516a971f5f5ba59bed330ae10778c20f"
+    ],
+    "runner_image": "ubuntu24 20261129.29.1",
+    "snapshot_tier": {
+      "jdk": "21.0.13+9-LTS",
+      "name": "github-ubuntu24-x64-4vcpu-16gb-v1"
+    }
+  },
+  "source_artifact_id": 16252313494,
+  "source_result_path": "run/js.snapshot.basic.small/3/result.json"
+}
