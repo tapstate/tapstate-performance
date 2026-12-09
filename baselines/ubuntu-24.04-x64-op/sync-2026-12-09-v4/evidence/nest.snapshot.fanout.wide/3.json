@@ -1,0 +1,366 @@
+{
+  "arms": {
+    "high-fanout": {
+      "completion_ms": 150536.0,
+      "independent_readback_rows": 7500,
+      "metrics": [
+        {
+          "binding": {
+            "conditions": {
+              "clock_resolution_ms": 1,
+              "database_conditions": {
+                "batch_size": 32,
+                "mongo_version": "7.0.50",
+                "pre_images": false,
+                "replica_set": "docker-rs",
+                "string_base_lengths": {
+                  "children": 146,
+                  "roots": 147
+                },
+                "write_concern": "majority"
+              },
+              "effective_input_rows": {
+                "children": 120000,
+                "roots": 7500
+              },
+              "mongo_topology": "shared replica set",
+              "protocol": "mongo-nest-snapshot-pdk-read-ack-v1"
+            },
+            "scope": "pipeline",
+            "source": "snapshot source reads and target writer acknowledgements",
+            "unit": "ms",
+            "window_ref": "completion"
+          },
+          "metric": "completion_ms",
+          "value": 150536.0
+        },
+        {
+          "binding": {
+            "conditions": {
+              "database_conditions": {
+                "batch_size": 32,
+                "mongo_version": "7.0.50",
+                "pre_images": false,
+                "replica_set": "docker-rs",
+                "string_base_lengths": {
+                  "children": 146,
+                  "roots": 147
+                },
+                "write_concern": "majority"
+              },
+              "effective_input_rows": {
+                "children": 120000,
+                "roots": 7500
+              },
+              "mongo_topology": "shared replica set",
+              "op_heap_limit_mib": 1536,
+              "sampling_interval_ms": 500
+            },
+            "scope": "OP process",
+            "source": "procfs process status",
+            "unit": "B",
+            "window_ref": "startup"
+          },
+          "metric": "startup.rss_peak_bytes",
+          "value": 468897792
+        },
+        {
+          "binding": {
+            "conditions": {
+              "database_conditions": {
+                "batch_size": 32,
+                "mongo_version": "7.0.50",
+                "pre_images": false,
+                "replica_set": "docker-rs",
+                "string_base_lengths": {
+                  "children": 146,
+                  "roots": 147
+                },
+                "write_concern": "majority"
+              },
+              "effective_input_rows": {
+                "children": 120000,
+                "roots": 7500
+              },
+              "mongo_topology": "shared replica set",
+              "op_heap_limit_mib": 1536,
+              "sampling_interval_ms": 500
+            },
+            "scope": "OP process",
+            "source": "procfs process status",
+            "unit": "B",
+            "window_ref": "snapshot"
+          },
+          "metric": "snapshot.rss_peak_bytes",
+          "value": 2051694592
+        },
+        {
+          "binding": {
+            "conditions": {
+              "database_conditions": {
+                "batch_size": 32,
+                "mongo_version": "7.0.50",
+                "pre_images": false,
+                "replica_set": "docker-rs",
+                "string_base_lengths": {
+                  "children": 146,
+                  "roots": 147
+                },
+                "write_concern": "majority"
+              },
+              "effective_input_rows": {
+                "children": 120000,
+                "roots": 7500
+              },
+              "mongo_topology": "shared replica set",
+              "op_heap_limit_mib": 1536,
+              "sampling_interval_ms": 500
+            },
+            "scope": "OP process",
+            "source": "procfs process status",
+            "unit": "B",
+            "window_ref": "readback"
+          },
+          "metric": "readback.rss_peak_bytes",
+          "value": 2051948544
+        },
+        {
+          "binding": {
+            "conditions": {
+              "database_conditions": {
+                "batch_size": 32,
+                "mongo_version": "7.0.50",
+                "pre_images": false,
+                "replica_set": "docker-rs",
+                "string_base_lengths": {
+                  "children": 146,
+                  "roots": 147
+                },
+                "write_concern": "majority"
+              },
+              "effective_input_rows": {
+                "children": 120000,
+                "roots": 7500
+              },
+              "mongo_topology": "shared replica set",
+              "op_heap_limit_mib": 1536,
+              "sampling_interval_ms": 500
+            },
+            "scope": "OP process",
+            "source": "procfs process status",
+            "unit": "B",
+            "window_ref": "idle"
+          },
+          "metric": "idle.rss_peak_bytes",
+          "value": 2052055040
+        }
+      ],
+      "source_counts": {
+        "children": 120000,
+        "roots": 7500
+      },
+      "trace_cross_check": null,
+      "trace_paths": [
+        "run/nest.snapshot.fanout.wide/3/high-fanout/snapshot-writes.tsv.ack",
+        "run/nest.snapshot.fanout.wide/3/high-fanout/snapshot-writes.tsv"
+      ]
+    },
+    "ordinary": {
+      "completion_ms": 74809.0,
+      "independent_readback_rows": 7500,
+      "metrics": [
+        {
+          "binding": {
+            "conditions": {
+              "clock_resolution_ms": 1,
+              "database_conditions": {
+                "batch_size": 32,
+                "mongo_version": "7.0.50",
+                "pre_images": false,
+                "replica_set": "docker-rs",
+                "string_base_lengths": {
+                  "children": 146,
+                  "roots": 147
+                },
+                "write_concern": "majority"
+              },
+              "effective_input_rows": {
+                "children": 30000,
+                "roots": 7500
+              },
+              "mongo_topology": "shared replica set",
+              "protocol": "mongo-nest-snapshot-pdk-read-ack-v1"
+            },
+            "scope": "pipeline",
+            "source": "snapshot source reads and target writer acknowledgements",
+            "unit": "ms",
+            "window_ref": "completion"
+          },
+          "metric": "completion_ms",
+          "value": 74809.0
+        },
+        {
+          "binding": {
+            "conditions": {
+              "database_conditions": {
+                "batch_size": 32,
+                "mongo_version": "7.0.50",
+                "pre_images": false,
+                "replica_set": "docker-rs",
+                "string_base_lengths": {
+                  "children": 146,
+                  "roots": 147
+                },
+                "write_concern": "majority"
+              },
+              "effective_input_rows": {
+                "children": 30000,
+                "roots": 7500
+              },
+              "mongo_topology": "shared replica set",
+              "op_heap_limit_mib": 1536,
+              "sampling_interval_ms": 500
+            },
+            "scope": "OP process",
+            "source": "procfs process status",
+            "unit": "B",
+            "window_ref": "startup"
+          },
+          "metric": "startup.rss_peak_bytes",
+          "value": 460652544
+        },
+        {
+          "binding": {
+            "conditions": {
+              "database_conditions": {
+                "batch_size": 32,
+                "mongo_version": "7.0.50",
+                "pre_images": false,
+                "replica_set": "docker-rs",
+                "string_base_lengths": {
+                  "children": 146,
+                  "roots": 147
+                },
+                "write_concern": "majority"
+              },
+              "effective_input_rows": {
+                "children": 30000,
+                "roots": 7500
+              },
+              "mongo_topology": "shared replica set",
+              "op_heap_limit_mib": 1536,
+              "sampling_interval_ms": 500
+            },
+            "scope": "OP process",
+            "source": "procfs process status",
+            "unit": "B",
+            "window_ref": "snapshot"
+          },
+          "metric": "snapshot.rss_peak_bytes",
+          "value": 1553113088
+        },
+        {
+          "binding": {
+            "conditions": {
+              "database_conditions": {
+                "batch_size": 32,
+                "mongo_version": "7.0.50",
+                "pre_images": false,
+                "replica_set": "docker-rs",
+                "string_base_lengths": {
+                  "children": 146,
+                  "roots": 147
+                },
+                "write_concern": "majority"
+              },
+              "effective_input_rows": {
+                "children": 30000,
+                "roots": 7500
+              },
+              "mongo_topology": "shared replica set",
+              "op_heap_limit_mib": 1536,
+              "sampling_interval_ms": 500
+            },
+            "scope": "OP process",
+            "source": "procfs process status",
+            "unit": "B",
+            "window_ref": "readback"
+          },
+          "metric": "readback.rss_peak_bytes",
+          "value": 1552633856
+        },
+        {
+          "binding": {
+            "conditions": {
+              "database_conditions": {
+                "batch_size": 32,
+                "mongo_version": "7.0.50",
+                "pre_images": false,
+                "replica_set": "docker-rs",
+                "string_base_lengths": {
+                  "children": 146,
+                  "roots": 147
+                },
+                "write_concern": "majority"
+              },
+              "effective_input_rows": {
+                "children": 30000,
+                "roots": 7500
+              },
+              "mongo_topology": "shared replica set",
+              "op_heap_limit_mib": 1536,
+              "sampling_interval_ms": 500
+            },
+            "scope": "OP process",
+            "source": "procfs process status",
+            "unit": "B",
+            "window_ref": "idle"
+          },
+          "metric": "idle.rss_peak_bytes",
+          "value": 1547698176
+        }
+      ],
+      "source_counts": {
+        "children": 30000,
+        "roots": 7500
+      },
+      "trace_cross_check": null,
+      "trace_paths": [
+        "run/nest.snapshot.fanout.wide/3/ordinary/snapshot-writes.tsv.ack",
+        "run/nest.snapshot.fanout.wide/3/ordinary/snapshot-writes.tsv"
+      ]
+    }
+  },
+  "batch": 5,
+  "case_id": "nest.snapshot.fanout.wide",
+  "case_version": 3,
+  "measurement": {
+    "attempt": 1,
+    "code_sha": "9f9bb3669426d78a1741c49dc6fa09af5a3a43ed",
+    "manifest_sha256": "af38cc010f25b909d525b6cbb090a82d6c80272df4383c51df23ca5da8a439f7",
+    "measured_on": "2026-12-09",
+    "run_id": 48226374699
+  },
+  "repeat": 3,
+  "retained_observations": [
+    {
+      "encoding": "gzip",
+      "path": "baselines/ubuntu-24.04-x64-op/sync-2026-12-09-v4/evidence/raw/nest.snapshot.fanout.wide/3/result.json.gz",
+      "sha256_uncompressed": "8d74c8592b38fa27c5dc39ef3f58034422bf2960da5ee69627d4e67b5c5a9b39"
+    }
+  ],
+  "runner": {
+    "cpu": "AMD EPYC 7763 64-Core Processor",
+    "memory_mib": 15983,
+    "mongo_images": [
+      "mongo@sha256:9cd8fe3671ece58fce719a18daf16aab516a971f5f5ba59bed330ae10778c20f"
+    ],
+    "runner_image": "ubuntu24 20261129.29.1",
+    "snapshot_tier": {
+      "jdk": "21.0.13+9-LTS",
+      "name": "github-ubuntu24-x64-4vcpu-16gb-v1"
+    }
+  },
+  "source_artifact_id": 16252313494,
+  "source_result_path": "run/nest.snapshot.fanout.wide/3/result.json"
+}
